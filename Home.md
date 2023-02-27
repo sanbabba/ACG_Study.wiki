@@ -37,6 +37,7 @@ az group list (to verify, RG deletion)
 
 ![image](https://user-images.githubusercontent.com/6567692/221435775-f9274fc9-6ce8-4b00-b896-7f6bdf61eb30.png)
 
+![image](https://user-images.githubusercontent.com/6567692/221462376-b8618187-ca4e-41c3-9c71-1712f8a10c85.png)
 
 
 
